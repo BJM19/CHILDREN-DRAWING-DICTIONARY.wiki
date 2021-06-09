@@ -9,3 +9,29 @@ Antes de registrar la palabra, el sistema verificara que no se encuentre ya regi
 Si la palabra al registrarse corresponde a una que aún no está registrada, se debe solicitara al usuario realizar la conformación del registro.
 
 El sistema no debe permitir que se registre dos veces la misma palabra.
+
+# Buscar palabra 
+## Descripción
+Como Estudiante
+Quiero poder seleccionar una palabra
+Para luego seleccionarla y realizar el dibujo de esta palabra.
+## Criterios de aceptación
+Antes de buscar la palabra, el sistema verificara que se encuentre ya registrada, si no lo está notificara que la palabra no existe.
+
+# Seleccionar palabra 
+## Descripción
+Como Estudiante
+Quiero poder seleccionar una palabra
+Para luego realizar el dibujo de esta palabra.
+## Criterios de aceptación
+Al seleccionar la palabra, el sistema necesitara una confirmación de la selección.
+
+# Dibujar en el tablero 
+## Descripción
+Como Estudiante
+Quiero poder dibujar en el tablero
+Para luego guardar este dibujo 
+## Criterios de aceptación
+Al guardar el dibujo, el sistema necesitara una confirmación de la selección.
+
+
