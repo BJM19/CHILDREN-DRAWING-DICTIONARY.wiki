@@ -12,4 +12,4 @@ CHILDREN DRAWING DICTIONARY, ayudara en la etapa de aprendizaje temprano proporc
 
 Esta idea surgió de querer usar un diccionario como la RAE de una manera divertida.
 
-![](https://drive.google.com/file/d/1L1bBvLj_Y-Iw15SLQnDWi_JMF8T-KVRK/view?usp=sharing)
+![](https://github.com/BJM19/Competencia-de-la-doble-rendija/blob/master/catalogo.png)
