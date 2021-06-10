@@ -51,3 +51,26 @@ Para luego guardar este dibujo .
 Al guardar el dibujo, el sistema necesitara una confirmación de la selección.
 
 
+# Registrar usuario
+## Descripción
+
+Como Profesor.
+
+Quiero poder registrar un nuevo usuario.
+
+Para permitirle a un estudiante utilizar el sistema.
+
+## Criterios de aceptación
+Antes de registrar el usuario, el sistema verificara que no se encuentre ya registrado el usuario, si lo esta no permitirá hacer el registro y se informara al profesor que esta ya existe.
+
+# Borrar usuario
+## Descripción
+
+Como Profesor.
+
+Quiero poder borrar un usuario.
+
+Para restringir a un estudiante utilizar el sistema.
+
+## Criterios de aceptación
+Antes de eliminar el usuario, el sistema verificara que se encuentre ya registrado el usuario, lo borra y notifica la eliminación.
