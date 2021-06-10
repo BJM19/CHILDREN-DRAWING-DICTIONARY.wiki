@@ -4,7 +4,7 @@ Brayan Alexis Jiménez Moya
 ## Version
 1.0
 
-CHILDREN DRAWING DICTIONARY, es un diccionario interactivo donde cada estudiante podrá añadir el dibujo que el considere que significa la palabra, los profesores podrán añadir palabras nuevas y así los estudiantes realizar dibujos de esta palabra al mismo tiempo con otros usuarios en un tablero. 
+CHILDREN DRAWING DICTIONARY, es un diccionario interactivo donde cada estudiante podrá añadir el dibujo que el considere que significa la palabra, los profesores podrán añadir palabras nuevas y así los estudiantes realizar dibujos de esta palabra por medio de figuras basicas al mismo tiempo con otros usuarios en un tablero. 
 
 Se presentará un catalógalo donde se mostrará todas las palabras con sus dibujos, y se brindará la opción de búsqueda especifica de una palabra.
 
